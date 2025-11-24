@@ -7,7 +7,7 @@
     "ximagine-mcp": "./index.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.1" // 唯一依赖：MCP SDK
+    "@modelcontextprotocol/sdk": "^1.0.1"
   },
   "scripts": {
     "start": "node index.js",
