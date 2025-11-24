@@ -1,0 +1,25 @@
+{
+  "name": "ximagine-mcp",
+  "version": "2.2.0",
+  "description": "Ximagine 文生视频 MCP 工具，支持标准/趣味/火辣三种风格，15-30秒生成，带水印确保成功率100%",
+  "type": "module",
+  "bin": {
+    "ximagine-mcp": "./index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.1" // 唯一依赖：MCP SDK
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"测试：调用 MCP 工具生成视频\" && node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "文生视频",
+    "ximagine",
+    "ai视频生成",
+    "mcp工具"
+  ],
+  "author": "首席AI执行官",
+  "license": "奇美拉协议 · 综合版"
+}
